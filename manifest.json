@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Special Signs Quick Copy",
+  "version": "1.0",
+  "description": "Quick copy special logical symbols with one click",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "clipboardWrite"
+  ]
+}
